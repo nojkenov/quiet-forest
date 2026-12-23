@@ -1,0 +1,17 @@
+node_modules/
+.test-profile/
+release*/
+*.zip
+*.log
+preview*.png
+preview*.html
+.env*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Local build helpers and notes
+/*.py
+/*.cmd
+/MAC-M1.txt
+/PLAN.md

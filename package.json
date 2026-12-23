@@ -1,0 +1,19 @@
+{
+  "name": "quiet-forest",
+  "version": "1.6.0",
+  "description": "A gentle offline focus garden",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.cjs",
+    "pack": "electron-packager . QuietForest --platform=win32 --arch=x64 --out=release-v1.6 --overwrite --ignore=release --ignore=tests --ignore=.test-profile --ignore=preview --ignore=docs --ignore=zip$ --ignore=\\.github",
+    "pack:mac": "electron-packager . QuietForest --platform=darwin --arch=arm64 --out=release-mac --ignore=release --ignore=tests --ignore=.test-profile --ignore=preview --ignore=docs --ignore=zip$ --ignore=\\.github",
+    "screenshots": "node tests/screenshots.cjs",
+    "test:ui": "node tests/calendar-ui.cjs && node tests/life-ui.cjs && node tests/study-ui.cjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "electron": "^45.3.1",
+    "playwright": "^1.58.0"
+  }
+}
